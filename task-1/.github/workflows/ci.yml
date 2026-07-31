@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      APP_NAME: python-app
+      APP_NAME: Flask-app
       IMAGE_TAG: ${{ github.run_number }}
 
     steps:
